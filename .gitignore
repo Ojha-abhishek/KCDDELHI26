@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+# Node
+node_modules/
+# Python
+__pycache__/
+*.pyc
+# local env
+.env
+# IDEs
+.vscode/
+.idea/
